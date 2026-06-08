@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Serenity - Weekly Plan</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&amp;family=DM+Sans:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container-high": "#e8e8e6",
+                      "error-container": "#ffdad6",
+                      "primary": "#4c6151",
+                      "tertiary-container": "#837258",
+                      "on-secondary-fixed": "#0c1e23",
+                      "on-secondary-container": "#55676e",
+                      "error": "#ba1a1a",
+                      "inverse-primary": "#b5ccb8",
+                      "outline": "#737872",
+                      "surface-container-lowest": "#ffffff",
+                      "on-secondary-fixed-variant": "#384a50",
+                      "outline-variant": "#c3c8c1",
+                      "on-tertiary-fixed-variant": "#53452e",
+                      "inverse-on-surface": "#f1f1ef",
+                      "on-tertiary-fixed": "#251a07",
+                      "surface-container-low": "#f4f4f2",
+                      "tertiary-fixed-dim": "#d9c4a5",
+                      "secondary-fixed": "#d2e6ed",
+                      "surface-dim": "#dadad8",
+                      "on-primary-fixed-variant": "#374b3c",
+                      "surface-tint": "#4e6353",
+                      "on-secondary": "#ffffff",
+                      "surface-variant": "#e2e3e1",
+                      "secondary-fixed-dim": "#b6cad1",
+                      "surface-container": "#eeeeec",
+                      "on-surface": "#1a1c1b",
+                      "on-surface-variant": "#434843",
+                      "primary-fixed-dim": "#b5ccb8",
+                      "secondary-container": "#d2e6ed",
+                      "primary-fixed": "#d1e9d4",
+                      "on-tertiary-container": "#fffbff",
+                      "on-error-container": "#93000a",
+                      "tertiary": "#695a41",
+                      "primary-container": "#647a69",
+                      "on-tertiary": "#ffffff",
+                      "surface-container-highest": "#e2e3e1",
+                      "surface": "#f9f9f7",
+                      "on-primary-fixed": "#0c1f13",
+                      "secondary": "#4f6168",
+                      "on-error": "#ffffff",
+                      "inverse-surface": "#2f3130",
+                      "tertiary-fixed": "#f6dfc0",
+                      "on-primary-container": "#f6fff4",
+                      "on-primary": "#ffffff",
+                      "background": "#f9f9f7",
+                      "surface-bright": "#f9f9f7",
+                      "on-background": "#1a1c1b"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-mobile": "20px",
+                      "gutter": "24px",
+                      "container-max": "1200px",
+                      "unit": "8px",
+                      "margin-desktop": "48px"
+              },
+              "fontFamily": {
+                      "headline-lg-mobile": ["Montserrat"],
+                      "body-md": ["DM Sans"],
+                      "body-lg": ["DM Sans"],
+                      "headline-lg": ["Montserrat"],
+                      "headline-md": ["Montserrat"],
+                      "label-sm": ["DM Sans"]
+              },
+              "fontSize": {
+                      "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "300"}],
+                      "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "headline-lg": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "300"}],
+                      "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                      "label-sm": ["13px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "500"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        body {
+            background-color: #f9f9f7;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            box-shadow: 0 12px 32px rgba(122, 144, 126, 0.08);
+        }
+        .time-marker::after {
+            content: "";
+            position: absolute;
+            left: 64px;
+            right: 0;
+            top: 50%;
+            height: 1px;
+            background: #e2e3e1;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-on-background">
+<!-- Top App Bar -->
+<header class="fixed top-0 w-full z-50 bg-background/80 backdrop-blur-md border-b border-outline-variant/30 flex justify-between items-center px-margin-mobile py-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-fixed-dim flex items-center justify-center overflow-hidden">
+<img alt="User Profile" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCO8psRkt4yMFFcitRFI57IgdUuyIcgt9EbxpzgP1VQCXCPP3lSnhmdL72TVYTxWSjwpJtWwTxU_XenTXzVL6cDhIHWQrcFxd7barc1Ai9Jin9U0JJpdKCnuAH3oRNSYwFxshLgUSfm-579PGdYwWxXmbFTie9JzqM6UdTb4XOoClO5flgXT-VJ0ttuKyPY3neJ9Gd7_HayEf7Gl1zjzdW-yI0130OGERshX3i6RH8Y7rZ8bB_fHp8p1liCjuoD42twHy7tnAzkJW2U"/>
+</div>
+<h1 class="font-headline-md text-headline-md text-primary">Serenity</h1>
+</div>
+<button class="material-symbols-outlined text-primary hover:opacity-80 transition-opacity active:scale-95 duration-200" data-icon="calendar_today">calendar_today</button>
+</header>
+<main class="pt-24 pb-32 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<!-- Date Header Navigation -->
+<section class="mb-10 text-center">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface mb-2">October 21–27</h2>
+<p class="text-on-surface-variant font-body-md">Your Week of Balance</p>
+</section>
+<!-- Horizontal Day Selector (Bento Style) -->
+<div class="flex overflow-x-auto gap-4 pb-6 no-scrollbar snap-x">
+<div class="flex-shrink-0 w-24 glass-card rounded-2xl p-4 flex flex-col items-center justify-center snap-center bg-primary-container text-on-primary-container">
+<span class="font-label-sm text-label-sm opacity-80">MON</span>
+<span class="font-headline-md text-headline-md font-bold">21</span>
+<div class="w-1 h-1 bg-on-primary-container rounded-full mt-2"></div>
+</div>
+<div class="flex-shrink-0 w-24 glass-card rounded-2xl p-4 flex flex-col items-center justify-center snap-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant">TUE</span>
+<span class="font-headline-md text-headline-md">22</span>
+</div>
+<div class="flex-shrink-0 w-24 glass-card rounded-2xl p-4 flex flex-col items-center justify-center snap-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant">WED</span>
+<span class="font-headline-md text-headline-md">23</span>
+</div>
+<div class="flex-shrink-0 w-24 glass-card rounded-2xl p-4 flex flex-col items-center justify-center snap-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant">THU</span>
+<span class="font-headline-md text-headline-md">24</span>
+</div>
+<div class="flex-shrink-0 w-24 glass-card rounded-2xl p-4 flex flex-col items-center justify-center snap-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant">FRI</span>
+<span class="font-headline-md text-headline-md">25</span>
+</div>
+</div>
+<!-- Vertical Schedule View -->
+<div class="space-y-4 mt-8 relative">
+<!-- 8:00 AM Block -->
+<div class="relative min-h-[80px] flex gap-4">
+<div class="w-12 text-right pt-2">
+<span class="text-label-sm font-label-sm text-on-surface-variant/60">08:00</span>
+</div>
+<div class="flex-1 border-t border-outline-variant/30 pt-4">
+<!-- Priority 1 Task -->
+<div class="glass-card bg-primary text-on-primary p-4 rounded-xl flex items-start gap-4 transition-transform hover:scale-[1.01]">
+<span class="material-symbols-outlined mt-1" data-icon="self_improvement">self_improvement</span>
+<div class="flex-1">
+<div class="flex justify-between items-center mb-1">
+<span class="font-label-sm text-[10px] tracking-widest bg-white/20 px-2 py-0.5 rounded-full uppercase">P1 • NON-NEGOTIABLE</span>
+<span class="text-label-sm opacity-80">45m</span>
+</div>
+<h3 class="font-body-lg text-body-lg font-bold">Morning Presence &amp; Breath</h3>
+<p class="text-label-sm opacity-80 mt-1">Grounding meditation and slow movement.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- 9:30 AM Block -->
+<div class="relative min-h-[120px] flex gap-4">
+<div class="w-12 text-right pt-2">
+<span class="text-label-sm font-label-sm text-on-surface-variant/60">09:30</span>
+</div>
+<div class="flex-1 border-t border-outline-variant/30 pt-4">
+<!-- Priority 2 Task -->
+<div class="glass-card p-4 rounded-xl flex items-start gap-4 transition-transform hover:scale-[1.01]">
+<span class="material-symbols-outlined text-primary mt-1" data-icon="work_outline">work_outline</span>
+<div class="flex-1">
+<div class="flex justify-between items-center mb-1">
+<span class="font-label-sm text-[10px] tracking-widest text-primary-container bg-primary-fixed px-2 py-0.5 rounded-full uppercase">P2 • DEEP WORK</span>
+<span class="text-label-sm text-on-surface-variant">2h</span>
+</div>
+<h3 class="font-body-lg text-body-lg text-on-surface">Strategic Planning Session</h3>
+<p class="text-label-sm text-on-surface-variant mt-1">Focusing on Q4 goals without digital distractions.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- 12:00 PM Block - PLEASURE -->
+<div class="relative min-h-[100px] flex gap-4">
+<div class="w-12 text-right pt-2">
+<span class="text-label-sm font-label-sm text-on-surface-variant/60">12:00</span>
+</div>
+<div class="flex-1 border-t border-outline-variant/30 pt-4">
+<div class="bg-secondary-fixed/50 border border-secondary/20 p-4 rounded-xl flex items-start gap-4 transition-transform hover:scale-[1.01]">
+<span class="material-symbols-outlined text-secondary mt-1" data-icon="restaurant">restaurant</span>
+<div class="flex-1">
+<div class="flex justify-between items-center mb-1">
+<span class="font-label-sm text-[10px] tracking-widest text-secondary bg-secondary-container px-2 py-0.5 rounded-full uppercase">PLEASURE</span>
+<span class="text-label-sm text-secondary">60m</span>
+</div>
+<h3 class="font-body-lg text-body-lg text-on-secondary-fixed font-bold italic">Slow Lunch &amp; Garden Walk</h3>
+</div>
+</div>
+</div>
+</div>
+<!-- 2:00 PM Block -->
+<div class="relative min-h-[100px] flex gap-4">
+<div class="w-12 text-right pt-2">
+<span class="text-label-sm font-label-sm text-on-surface-variant/60">14:00</span>
+</div>
+<div class="flex-1 border-t border-outline-variant/30 pt-4">
+<!-- Priority 3 Task -->
+<div class="glass-card p-4 rounded-xl border-l-4 border-tertiary-fixed-dim flex items-start gap-4 transition-transform hover:scale-[1.01]">
+<span class="material-symbols-outlined text-tertiary mt-1" data-icon="mail">mail</span>
+<div class="flex-1">
+<div class="flex justify-between items-center mb-1">
+<span class="font-label-sm text-[10px] tracking-widest text-on-tertiary-fixed-variant bg-tertiary-fixed px-2 py-0.5 rounded-full uppercase">P3 • MAINTENANCE</span>
+<span class="text-label-sm text-on-surface-variant">1h</span>
+</div>
+<h3 class="font-body-lg text-body-lg text-on-surface">Inbox Equilibrium</h3>
+</div>
+</div>
+</div>
+</div>
+<!-- 4:30 PM Block - PLEASURE -->
+<div class="relative min-h-[120px] flex gap-4">
+<div class="w-12 text-right pt-2">
+<span class="text-label-sm font-label-sm text-on-surface-variant/60">16:30</span>
+</div>
+<div class="flex-1 border-t border-outline-variant/30 pt-4">
+<div class="relative h-48 rounded-2xl overflow-hidden group cursor-pointer">
+<img alt="Yoga session" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A serene indoor yoga studio scene bathed in the soft, golden light of the late afternoon. A single yoga mat is laid out on a clean light wood floor, surrounded by lush green house plants. The atmosphere is peaceful and minimalist, echoing the Serenity brand's soft sage and sand color palette. Gentle lens flares and subtle dust motes dance in the air, creating a tranquil digital respite aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHKaY3__pHapO8lSz9vq3p4j8Ez4S8_EvLAV8vGwU2xWGTKP4qUle07TW7G-MaILrkC_IOJnpeKx2iPKLEuqVTh8-T1Riby_pUOfpqE1H7XGIxrzd7JIJJIWma8JZDdxU5iq5-kQewNgml-nretcWy9kaQTUksjXhdbI19k3cNlIkMt4uYeXBYje5-qfB-yppT7Z5aV33UyNdGEC9VaRyAQ7mWYUQzyzKmU0-Yw1HsgovGrRPKnH21gCCUJASrhKtSgoK3MYS3TlbV"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent flex flex-col justify-end p-6">
+<span class="font-label-sm text-[10px] tracking-widest text-white/90 bg-white/20 self-start px-2 py-0.5 rounded-full uppercase mb-2">PLEASURE • P1</span>
+<h3 class="text-white font-headline-md text-headline-md mb-1">Restorative Flow</h3>
+<p class="text-white/80 font-body-md">Honoring the body after a day of focus.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- 6:00 PM Block -->
+<div class="relative min-h-[80px] flex gap-4">
+<div class="w-12 text-right pt-2">
+<span class="text-label-sm font-label-sm text-on-surface-variant/60">18:00</span>
+</div>
+<div class="flex-1 border-t border-outline-variant/30 pt-4">
+<!-- Priority 4 Task -->
+<div class="glass-card p-4 rounded-xl border-dashed border-2 border-outline-variant flex items-start gap-4">
+<span class="material-symbols-outlined text-on-surface-variant mt-1" data-icon="brush">brush</span>
+<div class="flex-1">
+<div class="flex justify-between items-center mb-1">
+<span class="font-label-sm text-[10px] tracking-widest text-on-surface-variant bg-surface-container-high px-2 py-0.5 rounded-full uppercase">P4 • ASPIRATIONAL</span>
+</div>
+<h3 class="font-body-lg text-body-lg text-on-surface-variant">Sketching or Free Writing</h3>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-surface/80 dark:bg-surface/80 backdrop-blur-md shadow-[0_-4px_24px_rgba(122,144,126,0.08)] rounded-t-xl z-50">
+<a class="flex flex-col items-center justify-center text-on-secondary-container hover:bg-surface-variant/50 rounded-full transition-colors p-2" href="#">
+<span class="material-symbols-outlined" data-icon="home_max">home_max</span>
+<span class="font-label-sm text-label-sm mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-5 py-1 active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="calendar_view_week">calendar_view_week</span>
+<span class="font-label-sm text-label-sm mt-1">Weekly</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-secondary-container hover:bg-surface-variant/50 rounded-full transition-colors p-2" href="#">
+<span class="material-symbols-outlined" data-icon="format_list_bulleted">format_list_bulleted</span>
+<span class="font-label-sm text-label-sm mt-1">Activity</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-secondary-container hover:bg-surface-variant/50 rounded-full transition-colors p-2" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-label-sm text-label-sm mt-1">Settings</span>
+</a>
+</nav>
+<!-- Custom Floating Action Button -->
+<button class="fixed right-6 bottom-28 w-14 h-14 bg-primary text-on-primary rounded-full shadow-lg flex items-center justify-center transition-transform hover:scale-110 active:scale-95 z-40">
+<span class="material-symbols-outlined text-3xl" data-icon="add">add</span>
+</button>
+<script>
+        // Micro-interaction for smooth scrolling to active day
+        document.addEventListener('DOMContentLoaded', () => {
+            const daySelector = document.querySelector('.overflow-x-auto');
+            const activeDay = document.querySelector('.bg-primary-container');
+            if (activeDay) {
+                daySelector.scrollLeft = activeDay.offsetLeft - (daySelector.offsetWidth / 2) + (activeDay.offsetWidth / 2);
+            }
+
+            // Simple parallax/fade effect on scroll
+            window.addEventListener('scroll', () => {
+                const scrolled = window.scrollY;
+                const header = document.querySelector('header');
+                if (scrolled > 20) {
+                    header.classList.add('shadow-sm');
+                } else {
+                    header.classList.remove('shadow-sm');
+                }
+            });
+        });
+    </script>
+</body></html>
